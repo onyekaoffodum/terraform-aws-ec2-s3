@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Logs
+crash.log
+crash.*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
